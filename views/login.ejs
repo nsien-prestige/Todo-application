@@ -1,12 +1,17 @@
-<% layout('layout') %>
+<div class="auth-container">
+  <form action="/auth/login-form" method="POST">
+    <h2>Login</h2>
+    <label>Username</label>
+    <input type="text" name="username" required>
 
-<h2>Login</h2>
-<form action="/auth/login" method="POST">
-  <label>Username</label>
-  <input type="text" name="username" required>
+    <label>Password</label>
+    <input type="password" name="password" required>
 
-  <label>Password</label>
-  <input type="password" name="password" required>
+    <button type="submit" class="btn btn-primary">Login</button>
 
-  <button type="submit">Login</button>
-</form>
+    <div class="form-link">
+      <span>Don't have an account? </span>
+      <a href="/auth/signup" class="btn btn-tertiary">Signup</a>
+    </div>
+  </form>
+</div>

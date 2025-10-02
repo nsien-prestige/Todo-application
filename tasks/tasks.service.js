@@ -65,7 +65,7 @@ const getUserTasks = async({ userId, status, page = 1, limit = 10 }) => {
 }
 
 const updateTask = async ({ taskId, userId, status}) => {
-    const task = await TaskModel.findOne({ _id: taskId, user: userId }, { status }, { new: true })
+    const task = await TaskModel.findOne({ _id: taskId, user: userId })
 
     if (!task) {
         return {

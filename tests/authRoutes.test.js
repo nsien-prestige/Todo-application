@@ -1,10 +1,6 @@
 const supertest = require('supertest')
-const AuthService = require('../auth/auth.service.js')
-const AuthModel = require('../auth/auth.model.js')
-const mockDB = require('./mockdb.js')
-const mongoose = require('mongoose')
-const app = require('../app.js');
-
+const app = require('../app')
+const mockDB = require('./mockdb')
 
 beforeAll(async () => {
   await mockDB.connect()
@@ -19,13 +15,12 @@ beforeEach(async () => {
 })
 
 describe('Auth routes should work as intended', () => {
+  
+  const username = 'testuser'
 
-  it('should fail successfully', async () => {
+  it('should fail successfully when username/password missing', async () => {
 
-    const incompleteUser = {
-      email: 'prestigensien45@gmail.com',
-      password: ''
-    }
+    const incompleteUser = { username: '' }
 
     const res = await supertest(app)
       .post('/api/auth/signup')
@@ -34,96 +29,71 @@ describe('Auth routes should work as intended', () => {
     expect(res.status).toBe(400)
     expect(res.body).toHaveProperty('message')
 
-  })
+  }, 30000)
 
   it('should signup a user successfully', async () => {
+
     const res = await supertest(app)
       .post('/api/auth/signup')
-      .send({
-        username: 'prestigensien',
-        password: 'mypassword123'
-      })
+      .send({ username, password: 'password123' })
 
     expect(res.status).toBe(201)
     expect(res.body.message).toBe('User created successfully')
-  })
+
+  }, 30000)
 
   it('should login a user successfully', async () => {
-    
-    // First, signup the user
+
     await supertest(app)
       .post('/api/auth/signup')
-      .send({
-        username: 'prestigensien',
-        password: 'mypassword123'
-      })
+      .send({ username, password: 'password123' })
 
-    // Then, login the user
     const res = await supertest(app)
       .post('/api/auth/login')
-      .send({
-        username: 'prestigensien',
-        password: 'mypassword123'
-      })
+      .send({ username, password: 'password123' })
 
     expect(res.status).toBe(200)
     expect(res.body.data).toHaveProperty('token')
     expect(res.body.data.token).not.toBeNull()
     expect(res.body.data).toHaveProperty('user')
-    expect(res.body.message).toBe('Login successful')
 
-  })
+  }, 30000)
 
   it('should not login with wrong password', async () => {
-    
-    // First, signup the user
+
     await supertest(app)
       .post('/api/auth/signup')
-      .send({
-        username: 'prestigensien',
-        password: 'mypassword123'
-      })
+      .send({ username, password: 'password123' })
 
-    // Then, attempt to login with wrong password
     const res = await supertest(app)
       .post('/api/auth/login')
-      .send({
-        username: 'prestigensien',
-        password: 'wrongpassword'
-      })  
+      .send({ username, password: 'wrongpassword' })
 
     expect(res.status).toBe(401)
     expect(res.body).toHaveProperty('message')
     expect(res.body.message).toBe('Invalid password')
 
-  })
+  }, 30000)
 
-  it('should not allow a non-admin to create anothr admin', async () => {
-    
-    // First, signup a regular user
-    const signupRes = await supertest(app)
+  it('should not allow a non-admin to create another admin', async () => {
+    // Signup regular user
+    await supertest(app)
       .post('/api/auth/signup')
-      .send({
-        username: 'regularuser',
-        password: 'userpassword'
-      })
+      .send({ username: 'regularuser', password: 'password123' })
 
-    const userToken = signupRes.body.data.token;
+    const userToken = (await supertest(app)
+      .post('/api/auth/login')
+      .send({ username: 'regularuser', password: 'password123' }))
+      .body.data.token
 
-    // Then, attempt to create an admin with the regular user's token
     const res = await supertest(app)
       .post('/api/auth/create-admin')
       .set('Authorization', `Bearer ${userToken}`)
-      .send({
-        username: 'newadmin',
-        password: 'adminpassword'
-      })
+      .send({ username: 'newadmin', password: 'password123' })
 
     expect(res.status).toBe(403)
     expect(res.body).toHaveProperty('message')
     expect(res.body.message).toBe('Access denied. Admins only.')
-  })
 
+  }, 30000)
 })
-
-

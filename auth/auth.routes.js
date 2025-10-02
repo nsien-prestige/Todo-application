@@ -1,21 +1,38 @@
 const express = require('express')
-const AuthController = require('./auth.controller');
-const authenticateJWT = require('./auth.middleware');
+const {
+  SignUpAPIController,
+  LoginAPIController,
+  createAdminAPIController,
+  SignUpController,
+  LoginController,
+  createAdminController
+} = require('./auth.controller')
+const { authenticateJWT } = require('./auth.middleware')
 
-const AuthRouter = express.Router();
+const AuthRouter = express.Router()
 
-// Render pages
+// ----- API Routes -----
+AuthRouter.post('/signup', SignUpAPIController)
+AuthRouter.post('/login', LoginAPIController)
+AuthRouter.post('/create-admin', authenticateJWT, createAdminAPIController) 
 
-AuthRouter.get('/signup', (req, res) => res.render('signup', { title: 'Signup' }));
-AuthRouter.get('/login', (req, res) => res.render('login', { title: 'Login' }));
-AuthRouter.get('/create-admin', (req, res) => res.render('create-admin', { title: 'Create Admin' }));
+// ----- Frontend form submissions -----
+AuthRouter.post('/signup-form', SignUpController)
+AuthRouter.post('/login-form', LoginController)
+AuthRouter.post('/create-admin-form', authenticateJWT, createAdminController)
 
-// Handle Form Submissions
+// ----- EJS Pages -----
+AuthRouter.get('/signup', (req, res) => {
+    res.render('signup', { title: 'Signup', error: null })
+})
 
-AuthRouter.post('/signup', AuthController.SignUpController);
-AuthRouter.post('/login', AuthController.LoginController)
-AuthRouter.post('/create-admin', authenticateJWT, AuthController.createAdminController)
+AuthRouter.get('/login', (req, res) => {
+    res.render('login', { title: 'Login', error: null })
+})
+
+AuthRouter.get('/create-admin', (req, res) => {
+    res.render('create-admin', { title: 'Create Admin', error: null, success: null })
+})
 
 
-
-module.exports = AuthRouter;
+module.exports = AuthRouter

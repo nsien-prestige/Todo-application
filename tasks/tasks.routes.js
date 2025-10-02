@@ -1,16 +1,22 @@
-const TaskController = require('./tasks.controller');
-const authenticateJWT = require('../auth/auth.middleware');
+const express = require('express')
+const {
+  createTaskController,
+  getTasksController,
+  updateTaskController,
+  deleteTaskController,
+  renderTasks
+} = require('./tasks.controller')
+const { authenticateJWT } = require('../auth/auth.middleware')
 
-const TaskRouter = require('express').Router();
+const TaskRouter = express.Router()
 
-// Handle tasks
-TaskRouter.get('/', authenticateJWT, TaskController.getTasksController);
-TaskRouter.post('/', authenticateJWT, TaskController.createTaskController);
-TaskRouter.patch('/:taskId', authenticateJWT, TaskController.updateTaskController);
-TaskRouter.delete('/:taskId', authenticateJWT, TaskController.deleteTaskController);
+// ----- API Routes -----
+TaskRouter.post('/', authenticateJWT, createTaskController)
+TaskRouter.get('/', authenticateJWT, getTasksController)
+TaskRouter.put('/:taskId', authenticateJWT, updateTaskController)
+TaskRouter.delete('/:taskId', authenticateJWT, deleteTaskController)
 
-// Rendering pages
-TaskRouter.get('/tasks', authenticateJWT, TaskController.renderTasks);
+// ----- Frontend Routes -----
+TaskRouter.get('/tasks', authenticateJWT, renderTasks)
 
-
-module.exports = TaskRouter;
+module.exports = TaskRouter

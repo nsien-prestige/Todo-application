@@ -1,44 +1,34 @@
-<% layout('layout') %>
+<%- include('partials/header', { title: 'Tasks' }) %>
 
-<h2>My Tasks</h2>
+<div class="tasks-container">
+  <h2 class="tasks-title">Your Tasks</h2>
 
-<!-- Filter buttons -->
-<div>
-  <a href="/tasks?status=pending">Pending</a> |
-  <a href="/tasks?status=completed">Completed</a> |
-  <a href="/tasks">All</a>
-</div>
+  <!-- Add Task Form -->
+  <div class="add-task-form">
+    <form action="/tasks" method="POST">
+      <input type="text" name="title" placeholder="Task title" required class="task-input">
+      <input type="text" name="description" placeholder="Task description (optional)" class="task-input">
+      <button type="submit" class="btn btn-primary">Add Task</button>
+    </form>
+  </div>
 
-<!-- Create Task Form -->
-<form action="/tasks" method="POST">
-  <input type="text" name="title" placeholder="Task title" required>
-  <input type="text" name="description" placeholder="Task description">
-  <button type="submit">Add Task</button>
-</form>
-
-<!-- Task List -->
-<ul>
-  <% if (tasks.length === 0) { %>
-    <li>No tasks yet. Add one!</li>
+  <!-- No Tasks Message -->
+  <% if (!tasks || tasks.length === 0) { %>
+    <p class="no-tasks">No tasks yet. Add your first task above!</p>
   <% } %>
 
-  <% tasks.forEach(task => { %>
-    <li>
-      <strong><%= task.title %></strong> - <%= task.status %> <br>
-      <small><%= task.description %></small>
-      
-      <!-- Mark completed -->
-      <% if (task.status === 'pending') { %>
-        <form action="/tasks/<%= task._id %>?_method=PATCH" method="POST" style="display:inline;">
-          <input type="hidden" name="status" value="completed">
-          <button type="submit">Mark Completed</button>
-        </form>
-      <% } %>
+  <!-- Tasks List -->
+  <div class="tasks-list">
+    <% tasks.forEach(task => { %>
+      <div class="task-card <%= task.status %>">
+        <h3 class="task-title"><%= task.title %></h3>
+        <% if (task.description) { %>
+          <p class="task-desc"><%= task.description %></p>
+        <% } %>
+        <p class="task-status">Status: <span><%= task.status %></span></p>
+      </div>
+    <% }) %>
+  </div>
+</div>
 
-      <!-- Delete -->
-      <form action="/tasks/<%= task._id %>?_method=DELETE" method="POST" style="display:inline;">
-        <button type="submit">Delete</button>
-      </form>
-    </li>
-  <% }) %>
-</ul>
+<%- include('partials/footer') %>

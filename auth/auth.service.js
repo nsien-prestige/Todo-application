@@ -21,7 +21,7 @@ const SignUp = async ({ username, password }) => {
     const newUser = await AuthModel.create({ 
         username: username.toLowerCase(),
         password,
-        usertype: 'user', // <--- Users created via SignUp are always 'user' type
+        usertype: 'user', 
     })
 
     const token = JWT.encode({ // <--- Users are authenticated immediately after signup
@@ -67,10 +67,23 @@ const createAdmin = async ({ username, password, requester }) => {
         usertype: 'admin',
     })
 
+    const token = JWT.encode({ 
+        id: newUser._id,
+        username: newUser.username,
+        usertype: newUser.usertype
+    })
+
     return {
         code: 201,
         message: 'Admin created successfully',
-        data: newAdmin
+        data: {
+            admin: {
+                id: newAdmin._id,
+                username: newAdmin.username,
+                usertype: newAdmin.usertype
+            },
+            token
+        }
     }
 }
 
@@ -117,7 +130,7 @@ const Login = async ({ username, password }) => {
 
 const getAllUsers = async (requester) => {
 
-    if (requester.usertype !== 'admin') { // <--- Only admins can view all users
+    if (requester.usertype !== 'admin') { 
         return {
             code: 403,
             message: 'Only admins can view all users'
@@ -127,13 +140,13 @@ const getAllUsers = async (requester) => {
     return {
         code: 200,
         message: 'Users retrieved successfully',
-        data: await AuthModel.find({}, '-password') // <--- Exclude passwords from the response
+        data: await AuthModel.find({}, '-password') 
     }
 }
 
 const deleteUser = async (username, requester) => {
 
-    if (requester.usertype !== 'admin') { // <--- Only admins can view all users
+    if (requester.usertype !== 'admin') { 
         return {
             code: 403,
             message: 'Only admins can view all users'
