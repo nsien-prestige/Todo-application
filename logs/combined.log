@@ -1,0 +1,604 @@
+2025-10-01T00:26:21.570Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"11ms","user":"Guest"}
+2025-10-01T00:26:21.738Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T00:26:21.822Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:26:21.866Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:26:21.881Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"79ms","user":"testUserId"}
+2025-10-01T00:26:22.764Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:26:22.804Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:26:22.823Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"101ms","user":"testUserId"}
+2025-10-01T00:26:22.891Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:26:22.896Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:26:22.901Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T00:26:22.926Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:26:22.951Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:26:22.957Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"41ms","user":"testUserId"}
+2025-10-01T00:26:23.006Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:26:23.009Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:26:23.013Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"13ms","user":"testUserId"}
+2025-10-01T00:26:23.043Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:26:23.045Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:26:23.049Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T00:54:41.441Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:54:41.492Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:54:41.519Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"112ms","user":"testUserId"}
+2025-10-01T00:54:41.608Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:54:41.614Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:54:41.618Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T00:54:41.675Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:54:41.734Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:54:41.741Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"99ms","user":"testUserId"}
+2025-10-01T00:54:41.890Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:54:41.896Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:54:41.902Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"48ms","user":"testUserId"}
+2025-10-01T00:54:41.984Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:54:41.988Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:54:41.992Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T00:54:46.145Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"25ms","user":"Guest"}
+2025-10-01T00:54:46.277Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"10ms","user":"Guest"}
+2025-10-01T00:54:46.351Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:54:46.405Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:54:46.420Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"109ms","user":"testUserId"}
+2025-10-01T00:57:07.335Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:07.382Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:07.404Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"116ms","user":"testUserId"}
+2025-10-01T00:57:07.491Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:07.496Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:07.502Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"19ms","user":"testUserId"}
+2025-10-01T00:57:07.539Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:57:07.571Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:57:07.582Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"61ms","user":"testUserId"}
+2025-10-01T00:57:07.646Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:07.663Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:07.668Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"34ms","user":"testUserId"}
+2025-10-01T00:57:07.708Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:07.711Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:07.716Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T00:57:11.517Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"14ms","user":"Guest"}
+2025-10-01T00:57:11.601Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T00:57:11.635Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:57:11.667Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:57:11.685Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"60ms","user":"testUserId"}
+2025-10-01T00:57:54.116Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:54.155Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:54.174Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"93ms","user":"testUserId"}
+2025-10-01T00:57:54.296Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:54.299Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:54.310Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"21ms","user":"testUserId"}
+2025-10-01T00:57:54.339Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:57:54.360Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:57:54.366Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"40ms","user":"testUserId"}
+2025-10-01T00:57:54.421Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:54.424Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:54.429Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"16ms","user":"testUserId"}
+2025-10-01T00:57:54.460Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T00:57:54.462Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T00:57:54.465Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"11ms","user":"testUserId"}
+2025-10-01T00:57:56.639Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"14ms","user":"Guest"}
+2025-10-01T00:57:56.756Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"9ms","user":"Guest"}
+2025-10-01T00:57:56.793Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T00:57:56.831Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T00:57:56.844Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"69ms","user":"testUserId"}
+2025-10-01T01:02:25.524Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"17ms","user":"Guest"}
+2025-10-01T01:02:25.689Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T01:02:25.747Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:02:25.786Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:02:25.798Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"76ms","user":"testUserId"}
+2025-10-01T01:02:28.374Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:02:28.411Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:02:28.430Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"73ms","user":"testUserId"}
+2025-10-01T01:02:28.501Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:02:28.505Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:02:28.508Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T01:02:28.538Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:02:28.558Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:02:28.565Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"41ms","user":"testUserId"}
+2025-10-01T01:02:28.606Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:02:28.608Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:02:28.614Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"22ms","user":"testUserId"}
+2025-10-01T01:02:28.656Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:02:28.661Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:02:28.666Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T01:12:30.228Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"19ms","user":"Guest"}
+2025-10-01T01:12:30.344Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:12:30.411Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T01:12:30.391Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:12:30.413Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"123ms","user":"testUserId"}
+2025-10-01T01:12:30.478Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:12:30.521Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:12:30.536Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"90ms","user":"testUserId"}
+2025-10-01T01:12:30.557Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:12:30.560Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:12:30.564Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T01:12:30.602Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:12:30.645Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:12:30.656Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"79ms","user":"testUserId"}
+2025-10-01T01:12:30.717Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:12:30.720Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:12:30.723Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"19ms","user":"testUserId"}
+2025-10-01T01:12:30.755Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:12:30.757Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:12:30.760Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"11ms","user":"testUserId"}
+2025-10-01T01:13:45.128Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"20ms","user":"Guest"}
+2025-10-01T01:13:45.301Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T01:13:45.359Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:13:45.357Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:13:45.401Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:13:45.411Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"82ms","user":"testUserId"}
+2025-10-01T01:13:45.396Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:13:45.414Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"104ms","user":"testUserId"}
+2025-10-01T01:13:45.512Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:13:45.516Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:13:45.523Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T01:13:45.567Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:13:45.585Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:13:45.596Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"52ms","user":"testUserId"}
+2025-10-01T01:13:45.647Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:13:45.650Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:13:45.656Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"22ms","user":"testUserId"}
+2025-10-01T01:13:45.693Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:13:45.696Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:13:45.702Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"20ms","user":"testUserId"}
+2025-10-01T01:14:58.540Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"17ms","user":"Guest"}
+2025-10-01T01:14:58.822Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"21ms","user":"Guest"}
+2025-10-01T01:14:58.789Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:14:58.839Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:14:58.866Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"184ms","user":"testUserId"}
+2025-10-01T01:14:58.885Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:14:58.936Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:14:58.947Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"95ms","user":"testUserId"}
+2025-10-01T01:14:59.021Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:14:59.035Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:14:59.040Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"42ms","user":"testUserId"}
+2025-10-01T01:14:59.118Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:14:59.151Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:14:59.156Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"93ms","user":"testUserId"}
+2025-10-01T01:14:59.197Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:14:59.200Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:14:59.202Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T01:14:59.235Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:14:59.236Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:14:59.239Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"11ms","user":"testUserId"}
+2025-10-01T01:15:40.848Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"37ms","user":"Guest"}
+2025-10-01T01:15:41.066Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"10ms","user":"Guest"}
+2025-10-01T01:15:41.065Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:15:41.122Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:15:41.104Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:15:41.128Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"118ms","user":"testUserId"}
+2025-10-01T01:15:41.184Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:15:41.198Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"109ms","user":"testUserId"}
+2025-10-01T01:15:41.360Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:15:41.370Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:15:41.390Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"55ms","user":"testUserId"}
+2025-10-01T01:15:41.446Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:15:41.468Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:15:41.473Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"60ms","user":"testUserId"}
+2025-10-01T01:15:41.538Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:15:41.546Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:15:41.551Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"30ms","user":"testUserId"}
+2025-10-01T01:15:41.602Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:15:41.605Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:15:41.613Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"20ms","user":"testUserId"}
+2025-10-01T01:18:58.697Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"27ms","user":"Guest"}
+2025-10-01T01:18:58.877Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:18:58.975Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T01:18:58.997Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:18:59.030Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"257ms","user":"testUserId"}
+2025-10-01T01:18:59.226Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:18:59.339Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:18:59.385Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"247ms","user":"testUserId"}
+2025-10-01T01:18:59.408Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:18:59.422Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:18:59.510Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"120ms","user":"testUserId"}
+2025-10-01T01:18:59.677Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:18:59.769Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:18:59.792Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"233ms","user":"testUserId"}
+2025-10-01T01:18:59.849Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:18:59.853Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:18:59.857Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"19ms","user":"testUserId"}
+2025-10-01T01:18:59.937Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:18:59.942Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:18:59.950Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"29ms","user":"testUserId"}
+2025-10-01T01:20:11.628Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"16ms","user":"Guest"}
+2025-10-01T01:20:11.711Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:20:11.810Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:20:11.830Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"207ms","user":"testUserId"}
+2025-10-01T01:20:11.878Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T01:20:12.059Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:20:12.110Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:20:12.128Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:20:12.145Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"102ms","user":"testUserId"}
+2025-10-01T01:20:12.149Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:20:12.162Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"158ms","user":"testUserId"}
+2025-10-01T01:20:12.295Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:20:12.360Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:20:12.366Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"160ms","user":"testUserId"}
+2025-10-01T01:20:12.420Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:20:12.422Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:20:12.426Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T01:20:12.460Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:20:12.462Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:20:12.469Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"15ms","user":"testUserId"}
+2025-10-01T01:21:30.242Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"11ms","user":"Guest"}
+2025-10-01T01:21:30.343Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"8ms","user":"Guest"}
+2025-10-01T01:21:30.409Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:21:30.449Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:21:30.459Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"74ms","user":"testUserId"}
+2025-10-01T01:21:32.112Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:21:32.157Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:21:32.177Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"111ms","user":"testUserId"}
+2025-10-01T01:21:32.281Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:21:32.292Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:21:32.297Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"24ms","user":"testUserId"}
+2025-10-01T01:21:32.357Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:21:32.385Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:21:32.396Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"71ms","user":"testUserId"}
+2025-10-01T01:21:32.446Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:21:32.449Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:21:32.452Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T01:21:32.491Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:21:32.494Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:21:32.499Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T01:22:28.518Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:22:28.572Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:22:28.598Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"148ms","user":"testUserId"}
+2025-10-01T01:22:28.841Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:22:28.852Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:22:28.863Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"36ms","user":"testUserId"}
+2025-10-01T01:22:28.946Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:22:29.049Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:22:29.061Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"159ms","user":"testUserId"}
+2025-10-01T01:22:29.335Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:22:29.488Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:22:29.512Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"240ms","user":"testUserId"}
+2025-10-01T01:22:29.592Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:22:29.595Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:22:29.603Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"23ms","user":"testUserId"}
+2025-10-01T01:37:30.542Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:37:30.606Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:37:30.627Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"157ms","user":"testUserId"}
+2025-10-01T01:37:30.831Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:37:30.859Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:37:30.866Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"63ms","user":"testUserId"}
+2025-10-01T01:37:30.892Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:37:30.903Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:37:30.916Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"30ms","user":"testUserId"}
+2025-10-01T01:37:30.973Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"4ms","user":"Guest"}
+2025-10-01T01:37:31.008Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T01:39:10.060Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:39:10.094Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:39:10.118Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"110ms","user":"testUserId"}
+2025-10-01T01:39:10.257Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:39:10.287Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:39:10.293Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"58ms","user":"testUserId"}
+2025-10-01T01:39:10.322Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:39:10.326Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:39:10.335Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"24ms","user":"testUserId"}
+2025-10-01T01:39:10.375Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T01:39:10.415Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"5ms","user":"Guest"}
+2025-10-01T01:39:10.806Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"14ms","user":"Guest"}
+2025-10-01T01:39:10.941Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T01:39:11.059Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:39:11.102Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:39:11.111Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"90ms","user":"testUserId"}
+2025-10-01T01:40:02.023Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:40:02.056Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:40:02.075Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"105ms","user":"testUserId"}
+2025-10-01T01:40:02.206Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:02.229Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:02.234Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"50ms","user":"testUserId"}
+2025-10-01T01:40:02.315Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:02.330Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:02.368Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"74ms","user":"testUserId"}
+2025-10-01T01:40:02.435Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T01:40:02.497Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T01:40:02.833Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"29ms","user":"Guest"}
+2025-10-01T01:40:03.127Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"13ms","user":"Guest"}
+2025-10-01T01:40:03.275Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:03.335Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:03.359Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"124ms","user":"testUserId"}
+2025-10-01T01:40:51.301Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"22ms","user":"Guest"}
+2025-10-01T01:40:51.306Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T01:40:51.342Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T01:40:51.360Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"104ms","user":"testUserId"}
+2025-10-01T01:40:51.417Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"5ms","user":"Guest"}
+2025-10-01T01:40:51.515Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:51.525Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:51.572Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:51.577Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"89ms","user":"testUserId"}
+2025-10-01T01:40:51.604Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T01:40:51.577Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:51.593Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"106ms","user":"testUserId"}
+2025-10-01T01:40:51.607Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T01:40:51.612Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"17ms","user":"testUserId"}
+2025-10-01T01:40:51.656Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T01:40:51.687Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:42:52.265Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"9ms","user":"Guest"}
+2025-10-01T09:42:52.346Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T09:42:52.400Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:42:52.424Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:42:52.430Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"49ms","user":"testUserId"}
+2025-10-01T09:42:53.292Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"147ms","user":"68dcf79c85b453dc7d50e996"}
+2025-10-01T09:42:53.340Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"18ms","user":"68dcf79c85b453dc7d50e996"}
+2025-10-01T09:42:53.373Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:42:53.391Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:43:22.269Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"34ms","user":"68dcf7baeea810ba8ff47c3c"}
+2025-10-01T09:43:22.306Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"16ms","user":"68dcf7baeea810ba8ff47c3c"}
+2025-10-01T09:43:22.329Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:43:22.341Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"1ms","user":"Guest"}
+2025-10-01T09:43:22.639Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"6ms","user":"Guest"}
+2025-10-01T09:43:22.724Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-01T09:43:22.752Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:43:22.778Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:43:22.785Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"48ms","user":"testUserId"}
+2025-10-01T09:43:53.419Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"45ms","user":"68dcf7d963b38326b23ed610"}
+2025-10-01T09:43:53.476Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"28ms","user":"68dcf7d963b38326b23ed610"}
+2025-10-01T09:43:53.505Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:43:53.521Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"1ms","user":"Guest"}
+2025-10-01T09:44:00.460Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T09:44:00.606Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"12ms","user":"Guest"}
+2025-10-01T09:44:00.650Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:44:00.681Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:44:00.687Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"60ms","user":"testUserId"}
+2025-10-01T09:44:41.334Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"34ms","user":"68dcf808dfceaed8a735cda5"}
+2025-10-01T09:44:41.364Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"10ms","user":"68dcf808dfceaed8a735cda5"}
+2025-10-01T09:44:41.383Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:44:41.394Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"1ms","user":"Guest"}
+2025-10-01T09:44:44.479Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"8ms","user":"Guest"}
+2025-10-01T09:44:44.534Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"2ms","user":"Guest"}
+2025-10-01T09:44:44.553Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:44:44.570Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:44:44.574Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"28ms","user":"testUserId"}
+2025-10-01T09:45:24.264Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"39ms","user":"68dcf833f52e2bccefaf4b63"}
+2025-10-01T09:45:24.302Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"15ms","user":"68dcf833f52e2bccefaf4b63"}
+2025-10-01T09:45:24.334Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:45:24.351Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"1ms","user":"Guest"}
+2025-10-01T09:45:29.526Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"7ms","user":"Guest"}
+2025-10-01T09:45:29.617Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T09:45:29.683Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:45:29.749Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:45:29.755Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"103ms","user":"testUserId"}
+2025-10-01T09:45:48.699Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"46ms","user":"68dcf84c10ac66b1b7f65318"}
+2025-10-01T09:45:48.733Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"13ms","user":"68dcf84c10ac66b1b7f65318"}
+2025-10-01T09:45:48.757Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:45:48.772Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"1ms","user":"Guest"}
+2025-10-01T09:45:51.236Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"4ms","user":"Guest"}
+2025-10-01T09:45:51.287Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"1ms","user":"Guest"}
+2025-10-01T09:45:51.311Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:45:51.327Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:45:51.330Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"29ms","user":"testUserId"}
+2025-10-01T09:46:34.599Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"86ms","user":"68dcf87a9aa3e7a92d76dcc5"}
+2025-10-01T09:46:34.650Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"12ms","user":"68dcf87a9aa3e7a92d76dcc5"}
+2025-10-01T09:46:34.677Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:46:34.693Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:46:39.308Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"15ms","user":"Guest"}
+2025-10-01T09:46:39.407Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"13ms","user":"Guest"}
+2025-10-01T09:46:39.449Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:46:39.471Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:46:39.478Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"49ms","user":"testUserId"}
+2025-10-01T09:47:07.462Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"43ms","user":"68dcf89bb31cc618bebc5eca"}
+2025-10-01T09:47:07.497Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"12ms","user":"68dcf89bb31cc618bebc5eca"}
+2025-10-01T09:47:07.524Z [INFO]: {"method":"PATCH","url":"/api/tasks","status":404,"duration":"2ms","user":"Guest"}
+2025-10-01T09:47:07.544Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T09:47:09.266Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"9ms","user":"Guest"}
+2025-10-01T09:47:09.304Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"2ms","user":"Guest"}
+2025-10-01T09:47:09.346Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:47:09.363Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:47:09.368Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"39ms","user":"testUserId"}
+2025-10-01T09:59:18.353Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"8ms","user":"Guest"}
+2025-10-01T09:59:18.437Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"2ms","user":"Guest"}
+2025-10-01T09:59:18.476Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T09:59:18.522Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T09:59:18.572Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"104ms","user":"testUserId"}
+2025-10-01T09:59:19.067Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T09:59:19.082Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T09:59:19.087Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"37ms","user":"68dcfb7694a57878db3a3266"}
+2025-10-01T09:59:19.128Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T09:59:19.130Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T09:59:19.131Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"8ms","user":"68dcfb7694a57878db3a3266"}
+2025-10-01T09:59:19.186Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"49ms","user":"68dcfb7694a57878db3a3266"}
+2025-10-01T09:59:19.228Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T09:59:19.230Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T09:59:19.233Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"12ms","user":"68dcfb7694a57878db3a3266"}
+2025-10-01T09:59:19.248Z [INFO]: {"method":"DELETE","url":"/api/tasks","status":404,"duration":"3ms","user":"Guest"}
+2025-10-01T11:25:31.272Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T11:25:31.333Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T11:25:31.356Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"182ms","user":"68dd0faa7930c797ad268930"}
+2025-10-01T11:25:31.624Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T11:25:31.629Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T11:25:31.633Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"22ms","user":"68dd0faa7930c797ad268930"}
+2025-10-01T11:25:31.840Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"170ms","user":"68dd0faa7930c797ad268930"}
+2025-10-01T11:25:31.922Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T11:25:31.926Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T11:25:31.948Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"58ms","user":"68dd0faa7930c797ad268930"}
+2025-10-01T11:25:32.065Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T11:25:32.075Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T11:25:32.085Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"42ms","user":"68dd0faa7930c797ad268930"}
+2025-10-01T11:25:35.922Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"30ms","user":"Guest"}
+2025-10-01T11:25:36.047Z [INFO]: {"method":"GET","url":"/api/tasks","status":401,"duration":"5ms","user":"Guest"}
+2025-10-01T11:25:36.106Z [ERROR]: {"action":"getUserTask","error":{"stringValue":"\"testUserId\"","valueType":"string","kind":"ObjectId","value":"testUserId","path":"user","reason":{},"name":"CastError","message":"Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""}}
+2025-10-01T11:25:36.148Z [ERROR]: "Cast to ObjectId failed for value \"testUserId\" (type string) at path \"user\" for model \"task\""
+2025-10-01T11:25:36.173Z [INFO]: {"method":"GET","url":"/api/tasks","status":500,"duration":"92ms","user":"testUserId"}
+2025-10-01T13:36:06.573Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":404,"duration":"6ms","user":"Guest"}
+2025-10-01T13:39:40.972Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"8ms","user":"Guest"}
+2025-10-01T14:10:22.366Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"6ms","user":"Guest"}
+2025-10-01T14:10:22.637Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"207ms","user":"Guest"}
+2025-10-01T14:10:22.786Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"132ms","user":"Guest"}
+2025-10-01T14:10:22.949Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"158ms","user":"Guest"}
+2025-10-01T14:16:35.868Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"4ms","user":"Guest"}
+2025-10-01T14:16:36.182Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"254ms","user":"Guest"}
+2025-10-01T14:16:36.383Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"182ms","user":"Guest"}
+2025-10-01T14:16:36.578Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"182ms","user":"Guest"}
+2025-10-01T14:21:22.947Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"5ms","user":"Guest"}
+2025-10-01T14:21:23.490Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"298ms","user":"Guest"}
+2025-10-01T14:21:23.725Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"211ms","user":"Guest"}
+2025-10-01T14:21:24.130Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"384ms","user":"Guest"}
+2025-10-01T14:21:24.341Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"165ms","user":"Guest"}
+2025-10-01T14:21:24.506Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"158ms","user":"Guest"}
+2025-10-01T14:26:22.245Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"8ms","user":"Guest"}
+2025-10-01T14:26:22.491Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"213ms","user":"Guest"}
+2025-10-01T14:26:22.647Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"127ms","user":"Guest"}
+2025-10-01T14:26:22.793Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"141ms","user":"Guest"}
+2025-10-01T14:26:22.935Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"129ms","user":"Guest"}
+2025-10-01T14:26:23.094Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"151ms","user":"Guest"}
+2025-10-01T14:26:23.235Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"128ms","user":"Guest"}
+2025-10-01T14:26:23.248Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"4ms","user":"68dd3a0fb3c29383df5cc413"}
+2025-10-01T15:11:06.851Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"13ms","user":"Guest"}
+2025-10-01T15:11:07.293Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"456ms","user":"Guest"}
+2025-10-01T15:11:07.332Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"370ms","user":"Guest"}
+2025-10-01T15:11:07.352Z [ERROR]: {"action":"createTask","error":{"errors":{"user":{"name":"ValidatorError","message":"Path `user` is required.","properties":{"message":"Path `user` is required.","type":"required","path":"user"},"kind":"required","path":"user"}},"_message":"task validation failed","name":"ValidationError","message":"task validation failed: user: Path `user` is required."}}
+2025-10-01T15:11:07.371Z [ERROR]: "task validation failed: user: Path `user` is required."
+2025-10-01T15:11:07.421Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"90ms","user":"68dd448aef5c32ac6f6fd3ba"}
+2025-10-01T15:11:07.637Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"278ms","user":"Guest"}
+2025-10-01T15:11:07.915Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"266ms","user":"Guest"}
+2025-10-01T15:11:08.260Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"318ms","user":"Guest"}
+2025-10-01T15:11:08.504Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"225ms","user":"Guest"}
+2025-10-01T15:11:08.793Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"269ms","user":"Guest"}
+2025-10-01T15:11:08.816Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"8ms","user":"68dd448c9a3026ba11aac0cc"}
+2025-10-01T18:00:28.909Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"7ms","user":"Guest"}
+2025-10-01T18:00:29.198Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"234ms","user":"Guest"}
+2025-10-01T18:00:29.194Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"287ms","user":"Guest"}
+2025-10-01T18:00:29.262Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"25ms","user":"68dd6c3cd3c09d7006000eab"}
+2025-10-01T18:00:29.398Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"176ms","user":"Guest"}
+2025-10-01T18:00:29.557Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"147ms","user":"Guest"}
+2025-10-01T18:00:29.762Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"189ms","user":"Guest"}
+2025-10-01T18:00:29.914Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"141ms","user":"Guest"}
+2025-10-01T18:00:30.078Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"149ms","user":"Guest"}
+2025-10-01T18:00:30.094Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"7ms","user":"68dd6c3d2a2361b6c2fa7a50"}
+2025-10-01T18:02:28.660Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"10ms","user":"Guest"}
+2025-10-01T18:02:28.886Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"273ms","user":"Guest"}
+2025-10-01T18:02:28.917Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68dd6cb47c4897af22d47cff"}
+2025-10-01T18:02:28.927Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"206ms","user":"Guest"}
+2025-10-01T18:02:29.225Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"283ms","user":"Guest"}
+2025-10-01T18:02:29.410Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"176ms","user":"Guest"}
+2025-10-01T18:02:29.590Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"155ms","user":"Guest"}
+2025-10-01T18:02:29.713Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"113ms","user":"Guest"}
+2025-10-01T18:02:29.835Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"110ms","user":"Guest"}
+2025-10-01T18:02:29.849Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"4ms","user":"68dd6cb5c7da180d58e33443"}
+2025-10-01T20:41:27.076Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"170ms","user":"Guest"}
+2025-10-01T20:41:31.927Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"3433ms","user":"Guest"}
+2025-10-01T20:41:32.684Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"3846ms","user":"Guest"}
+2025-10-01T20:41:33.759Z [ERROR]: {"action":"createTask","error":{"errorLabelSet":{}}}
+2025-10-01T20:41:33.914Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"1721ms","user":"Guest"}
+2025-10-01T20:41:35.068Z [ERROR]: "Client must be connected before running operations"
+2025-10-01T20:41:35.307Z [INFO]: {"method":"POST","url":"/api/tasks","status":500,"duration":"1620ms","user":"68dd91f92e13b027b3c5d18f"}
+2025-10-01T20:41:36.407Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"2415ms","user":"Guest"}
+2025-10-01T20:41:37.937Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"1430ms","user":"Guest"}
+2025-10-01T20:41:40.215Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"2253ms","user":"Guest"}
+2025-10-01T20:41:42.329Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"1877ms","user":"Guest"}
+2025-10-01T20:41:42.364Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"14ms","user":"68dd92044d5f47fa7ad6f14a"}
+2025-10-01T20:49:27.332Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"615ms","user":"Guest"}
+2025-10-01T20:49:27.600Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"86ms","user":"68dd93d67e42b64d57ebb101"}
+2025-10-01T21:45:22.990Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"853ms","user":"Guest"}
+2025-10-01T21:45:23.146Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"47ms","user":"68dda0f2501f963e18550bbb"}
+2025-10-01T21:45:23.490Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"283ms","user":"Guest"}
+2025-10-01T21:45:23.528Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"20ms","user":"68dda0f3501f963e18550bc2"}
+2025-10-01T21:45:23.578Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"23ms","user":"68dda0f3501f963e18550bc2"}
+2025-10-01T21:45:23.639Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"30ms","user":"68dda0f3501f963e18550bc2"}
+2025-10-01T21:45:23.784Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"119ms","user":"68dda0f3501f963e18550bc2"}
+2025-10-01T21:51:57.589Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"563ms","user":"Guest"}
+2025-10-01T21:51:57.698Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"51ms","user":"68dda27dd6141ab573d656fd"}
+2025-10-01T21:51:57.745Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"27ms","user":"68dda27dd6141ab573d656fd"}
+2025-10-01T21:51:57.786Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"22ms","user":"68dda27dd6141ab573d656fd"}
+2025-10-01T21:51:57.864Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"54ms","user":"68dda27dd6141ab573d656fd"}
+2025-10-01T21:56:24.280Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"1124ms","user":"Guest"}
+2025-10-01T21:56:24.395Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"55ms","user":"68dda3876ec3d09c7b3a525d"}
+2025-10-01T21:56:24.456Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"31ms","user":"68dda3876ec3d09c7b3a525d"}
+2025-10-01T21:56:24.525Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"28ms","user":"68dda3876ec3d09c7b3a525d"}
+2025-10-01T21:56:24.606Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"54ms","user":"68dda3876ec3d09c7b3a525d"}
+2025-10-01T22:08:24.290Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"175ms","user":"Guest"}
+2025-10-01T22:08:24.316Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"11ms","user":"68dda658cca6fc764e24d4e7"}
+2025-10-01T22:08:24.337Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"13ms","user":"68dda658cca6fc764e24d4e7"}
+2025-10-01T22:08:24.353Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"8ms","user":"68dda658cca6fc764e24d4e7"}
+2025-10-01T22:08:24.390Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"27ms","user":"68dda658cca6fc764e24d4e7"}
+2025-10-02T00:06:19.770Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"421ms","user":"Guest"}
+2025-10-02T00:06:19.824Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"28ms","user":"68ddc1fbf1ef2d9deab82d2b"}
+2025-10-02T00:06:19.865Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"22ms","user":"68ddc1fbf1ef2d9deab82d2b"}
+2025-10-02T00:06:19.902Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"18ms","user":"68ddc1fbf1ef2d9deab82d2b"}
+2025-10-02T00:06:19.983Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"51ms","user":"68ddc1fbf1ef2d9deab82d2b"}
+2025-10-02T00:06:20.316Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"252ms","user":"Guest"}
+2025-10-02T00:06:20.337Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68ddc1fcf1ef2d9deab82d38"}
+2025-10-02T00:10:30.833Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"374ms","user":"Guest"}
+2025-10-02T00:10:30.908Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"46ms","user":"68ddc2f664b8b7a4b41ad0fe"}
+2025-10-02T00:17:38.487Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"441ms","user":"Guest"}
+2025-10-02T00:17:38.561Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"42ms","user":"68ddc4a29642736e31120bea"}
+2025-10-02T00:33:10.058Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"856ms","user":"Guest"}
+2025-10-02T00:33:10.416Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"65ms","user":"68ddc8457e343157c50401c1"}
+2025-10-02T00:54:16.937Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"386ms","user":"Guest"}
+2025-10-02T00:54:17.020Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"47ms","user":"68ddcd38cdecdafb8f751176"}
+2025-10-02T01:15:44.966Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"422ms","user":"Guest"}
+2025-10-02T01:15:45.052Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"35ms","user":"68ddd2408e9c6b43b05bd461"}
+2025-10-02T01:15:45.137Z [INFO]: {"method":"PATCH","url":"/api/tasks/68ddd2418e9c6b43b05bd463","status":200,"duration":"66ms","user":"68ddd2408e9c6b43b05bd461"}
+2025-10-02T01:21:05.375Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"430ms","user":"Guest"}
+2025-10-02T01:21:05.447Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"39ms","user":"68ddd381719e8158f8b33956"}
+2025-10-02T01:21:05.516Z [INFO]: {"method":"PATCH","url":"/api/tasks/68ddd381719e8158f8b33958","status":200,"duration":"45ms","user":"68ddd381719e8158f8b33956"}
+2025-10-02T01:21:50.984Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"434ms","user":"Guest"}
+2025-10-02T01:21:51.053Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"35ms","user":"68ddd3aef056b3a2108437e7"}
+2025-10-02T01:21:51.114Z [INFO]: {"method":"PATCH","url":"/api/tasks/68ddd3aff056b3a2108437e9","status":200,"duration":"42ms","user":"68ddd3aef056b3a2108437e7"}
+2025-10-02T01:34:07.827Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"441ms","user":"Guest"}
+2025-10-02T01:34:07.865Z [INFO]: {"method":"POST","url":"/api/tasks","status":401,"duration":"3ms","user":"Guest"}
+2025-10-02T01:46:22.470Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"384ms","user":"Guest"}
+2025-10-02T01:46:22.509Z [INFO]: {"method":"POST","url":"/api/tasks","status":401,"duration":"2ms","user":"Guest"}
+2025-10-02T01:52:51.069Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"173ms","user":"Guest"}
+2025-10-02T01:52:51.092Z [INFO]: {"method":"POST","url":"/api/tasks","status":401,"duration":"2ms","user":"Guest"}
+2025-10-02T01:55:09.072Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"179ms","user":"Guest"}
+2025-10-02T01:55:09.097Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"12ms","user":"68dddb7c7d43143945b6563a"}
+2025-10-02T01:55:09.125Z [INFO]: {"method":"DELETE","url":"/api/tasks/68dddb7d7d43143945b6563c","status":200,"duration":"22ms","user":"68dddb7c7d43143945b6563a"}
+2025-10-02T01:55:09.156Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"19ms","user":"68dddb7c7d43143945b6563a"}
+2025-10-02T01:55:48.424Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"191ms","user":"Guest"}
+2025-10-02T01:55:48.454Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"12ms","user":"68dddba473f8ab5465634ad6"}
+2025-10-02T01:55:48.933Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"452ms","user":"Guest"}
+2025-10-02T01:55:48.962Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"13ms","user":"68dddba473f8ab5465634add"}
+2025-10-02T01:55:48.992Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68dddba473f8ab5465634add"}
+2025-10-02T01:55:49.013Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68dddba473f8ab5465634add"}
+2025-10-02T01:55:49.054Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"29ms","user":"68dddba473f8ab5465634add"}
+2025-10-02T01:55:49.217Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"143ms","user":"Guest"}
+2025-10-02T01:55:49.234Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"8ms","user":"68dddba573f8ab5465634aea"}
+2025-10-02T01:55:49.269Z [INFO]: {"method":"PATCH","url":"/api/tasks/68dddba573f8ab5465634aec","status":200,"duration":"25ms","user":"68dddba573f8ab5465634aea"}
+2025-10-02T01:55:49.419Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"130ms","user":"Guest"}
+2025-10-02T01:55:49.429Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"5ms","user":"68dddba573f8ab5465634af3"}
+2025-10-02T01:55:49.451Z [INFO]: {"method":"DELETE","url":"/api/tasks/68dddba573f8ab5465634af5","status":200,"duration":"14ms","user":"68dddba573f8ab5465634af3"}
+2025-10-02T01:55:49.474Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"16ms","user":"68dddba573f8ab5465634af3"}
+2025-10-02T01:56:21.162Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"294ms","user":"Guest"}
+2025-10-02T01:56:21.255Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"26ms","user":"68dddbc42910999483d9c803"}
+2025-10-02T01:56:21.342Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"9ms","user":"Guest"}
+2025-10-02T01:56:21.474Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"170ms","user":"Guest"}
+2025-10-02T01:56:21.493Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"11ms","user":"68dddbc52910999483d9c80a"}
+2025-10-02T01:56:21.507Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"6ms","user":"68dddbc52910999483d9c80a"}
+2025-10-02T01:56:21.523Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"7ms","user":"68dddbc52910999483d9c80a"}
+2025-10-02T01:56:21.548Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"17ms","user":"68dddbc52910999483d9c80a"}
+2025-10-02T01:56:21.603Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"227ms","user":"Guest"}
+2025-10-02T01:56:21.725Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"161ms","user":"Guest"}
+2025-10-02T01:56:21.743Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"8ms","user":"68dddbc52910999483d9c817"}
+2025-10-02T01:56:21.769Z [INFO]: {"method":"PATCH","url":"/api/tasks/68dddbc52910999483d9c819","status":200,"duration":"15ms","user":"68dddbc52910999483d9c817"}
+2025-10-02T01:56:21.796Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"179ms","user":"Guest"}
+2025-10-02T01:56:21.941Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"160ms","user":"Guest"}
+2025-10-02T01:56:21.954Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"7ms","user":"68dddbc52910999483d9c820"}
+2025-10-02T01:56:21.958Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"154ms","user":"Guest"}
+2025-10-02T01:56:21.976Z [INFO]: {"method":"DELETE","url":"/api/tasks/68dddbc52910999483d9c822","status":200,"duration":"16ms","user":"68dddbc52910999483d9c820"}
+2025-10-02T01:56:21.997Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"13ms","user":"68dddbc52910999483d9c820"}
+2025-10-02T01:56:22.153Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"174ms","user":"Guest"}
+2025-10-02T01:56:22.316Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"154ms","user":"Guest"}
+2025-10-02T01:56:22.492Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"145ms","user":"Guest"}
+2025-10-02T01:56:22.503Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"5ms","user":"68dddbc608a56fb45a0aa1ad"}
+2025-10-02T02:56:01.751Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":400,"duration":"102ms","user":"Guest"}
+2025-10-02T02:56:02.473Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"533ms","user":"Guest"}
+2025-10-02T02:56:02.735Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"238ms","user":"Guest"}
+2025-10-02T02:56:03.239Z [INFO]: {"method":"POST","url":"/api/auth/login","status":200,"duration":"494ms","user":"Guest"}
+2025-10-02T02:56:03.552Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"881ms","user":"Guest"}
+2025-10-02T02:56:03.698Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"82ms","user":"68dde9c2056d804bc2eda9bb"}
+2025-10-02T02:56:03.827Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"554ms","user":"Guest"}
+2025-10-02T02:56:03.973Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"245ms","user":"Guest"}
+2025-10-02T02:56:03.995Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"12ms","user":"68dde9c3056d804bc2eda9c3"}
+2025-10-02T02:56:04.027Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68dde9c3056d804bc2eda9c3"}
+2025-10-02T02:56:04.045Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"9ms","user":"68dde9c3056d804bc2eda9c3"}
+2025-10-02T02:56:04.055Z [INFO]: {"method":"POST","url":"/api/auth/login","status":401,"duration":"213ms","user":"Guest"}
+2025-10-02T02:56:04.126Z [INFO]: {"method":"GET","url":"/api/tasks?page=1&limit=10","status":200,"duration":"71ms","user":"68dde9c3056d804bc2eda9c3"}
+2025-10-02T02:56:04.289Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"210ms","user":"Guest"}
+2025-10-02T02:56:04.303Z [INFO]: {"method":"POST","url":"/api/auth/create-admin","status":403,"duration":"5ms","user":"68dde9c41b630a9a6c0e12cb"}
+2025-10-02T02:56:04.322Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"175ms","user":"Guest"}
+2025-10-02T02:56:04.344Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"10ms","user":"68dde9c4056d804bc2eda9d0"}
+2025-10-02T02:56:04.372Z [INFO]: {"method":"PATCH","url":"/api/tasks/68dde9c4056d804bc2eda9d2","status":200,"duration":"20ms","user":"68dde9c4056d804bc2eda9d0"}
+2025-10-02T02:56:04.608Z [INFO]: {"method":"POST","url":"/api/auth/signup","status":201,"duration":"215ms","user":"Guest"}
+2025-10-02T02:56:04.630Z [INFO]: {"method":"POST","url":"/api/tasks","status":201,"duration":"9ms","user":"68dde9c4056d804bc2eda9d9"}
+2025-10-02T02:56:04.657Z [INFO]: {"method":"DELETE","url":"/api/tasks/68dde9c4056d804bc2eda9db","status":200,"duration":"16ms","user":"68dde9c4056d804bc2eda9d9"}
+2025-10-02T02:56:04.687Z [INFO]: {"method":"GET","url":"/api/tasks","status":200,"duration":"20ms","user":"68dde9c4056d804bc2eda9d9"}

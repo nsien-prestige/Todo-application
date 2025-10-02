@@ -1,0 +1,12 @@
+<% layout('layout') %>
+
+<h2>Create Admin</h2>
+<form action="/auth/create-admin" method="POST">
+  <label>Username</label>
+  <input type="text" name="username" required>
+
+  <label>Password</label>
+  <input type="password" name="password" required>
+
+  <button type="submit">Create Admin</button>
+</form>
